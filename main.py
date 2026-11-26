@@ -196,7 +196,7 @@ Rispondi SOLO con l'array JSON, nient'altro.
                 response = client.chat.completions.create(
                     model=modello,
                     temperature=0.9,
-                    max_tokens=4096,
+                    max_completion_tokens=4096,
                     messages=[
                         {"role": "system", "content": system_msg},
                         {"role": "user", "content": user_msg}
