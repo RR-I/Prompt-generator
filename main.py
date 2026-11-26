@@ -304,7 +304,7 @@ with st.sidebar:
         tono    = st.text_input("💬 Tono e linguaggio desiderato (opzionale)", placeholder="es. professionale, amichevole, tecnico...")
         numero_prompt = st.slider("📈 Numero di prompt da generare", 10, 200, 50, step=10)
         modello = st.selectbox("🤖 Modello LLM da usare", [
-            "gpt-4", "gpt-4o", "gpt-4o-mini", "gpt-4-turbo","gpt-4-turbo-preview", "gpt-4.1", "gpt-5.1-chat-latest"
+            "gpt-5.1-chat-latest", "gpt-6-luna"
         ], index=1)
         submit = st.form_submit_button("🚀 Genera Prompt", use_container_width=True)
 
